@@ -2707,7 +2707,7 @@ packages:
     resolution: {integrity: sha512-WiCJLEECkO18gwqIp6+hJg0//p23HXp4S+gGtAKu3mI2F2/sXC4FvHvXvB0zJVVaTPhx1/tOwdbRsa1sOBIKqQ==}
 
   tinypool@1.0.1:
-    resolution: {integrity: sha512-URZYihUbRPcGv95En+sz6MfghfIc2OJ1sv/RmhWZLouPY0/8Vo80viwPvg3dlaS9fuq7fQMEfgRRK7BBZThBEA==}
+    resolution: {integrity: sha512-ybwMcCth5nYNjxKfLDGJHZsrtGs7z+3TzDJ6zgycrn3Ss+cuy/3+X7gxjog1MSdrrfOBRrxR0ZiC1bCc02AljQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.0.1/63fbd06d-bfc5-4881-ace4-86c1979cd224/83fc4661-fec3-4f99-9821-121c3815c8bc/tinypool-1.0.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinyrainbow@1.2.0:
